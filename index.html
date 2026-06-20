@@ -1,14 +1,99 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saúde Mental Importa</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">Mente Serena</a>
+            <ul class="nav-links">
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#quotes">Citações</a></li>
+                <li><a href="#get-help">Ajuda</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Abrir menu"></button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero" style="background: linear-gradient(rgba(162, 194, 232, 0.8), rgba(200, 230, 201, 0.7)), url('https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?q=80&w=1976&auto=format&fit=crop') no-repeat center center/cover;">
+            <div class="container">
+                <h1>Você não está sozinho.</h1>
+                <p>Encontre paz, apoio e um caminho para o bem-estar.</p>
+                <a href="#get-help" class="cta-button">Encontre Apoio Agora</a>
+            </div>
+        </section>
+
+        <section id="quotes" class="quotes">
+            <div class="container">
+                <h2>Palavras de Conforto</h2>
+                <div class="carousel">
+                    <div class="quote-slide active">
+                        <p>"A saúde mental não é um destino, mas uma jornada."</p>
+                    </div>
+                    <div class="quote-slide">
+                        <p>"Permita-se ser um iniciante. Ninguém começa sendo excelente."</p>
+                    </div>
+                    <div class="quote-slide">
+                        <p>"Sua saúde mental é uma prioridade. Sua felicidade é uma necessidade. Seu amor-próprio é uma obrigação."</p>
+                    </div>
+                    <div class="quote-slide">
+                        <p>"Respirar é o melhor remédio. Acalme a mente e deixe a alma falar."</p>
+                    </div>
+                    <button class="carousel-control prev">&lt;</button>
+                    <button class="carousel-control next">&gt;</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="get-help" class="get-help">
+            <div class="container">
+                <h2>Procure Ajuda. Você Merece.</h2>
+                <p>Se você ou alguém que você conhece está precisando de apoio, não hesite em procurar ajuda.</p>
+                <div class="help-info">
+                    <p class="phone-number">
+                        Ligue para: <a href="tel:188" title="Clique para ligar">188</a>
+                    </p>
+                    <p>(Centro de Valorização da Vida)</p>
+                </div>
+                <a href="tel:188" class="cta-button">Ligar Agora</a>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Nosso Espaço de Acolhimento</h2>
+                <p>Visite-nos para uma conversa ou para encontrar um ambiente seguro e acolhedor.</p>
+                <address>
+                    Rua da Esperança, 123<br>
+                    Bairro da Serenidade<br>
+                    Cidade da Paz, PA<br>
+                    CEP: 12345-678
+                </address>
+                 <form class="contact-form">
+                    <h3>Deixe uma mensagem</h3>
+                    <input type="text" name="name" placeholder="Seu nome" required>
+                    <input type="email" name="email" placeholder="Seu e-mail" required>
+                    <textarea name="message" placeholder="Sua mensagem" rows="4" required></textarea>
+                    <button type="submit" class="cta-button">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Mente Serena. Todos os direitos reservados.</p>
+            <p>Se precisar de ajuda imediata, ligue para 188.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
 </html>
